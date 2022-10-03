@@ -10,13 +10,13 @@
 
 * **Basic-layout-5:** https://github.com/jtoufik/Grid-layout-in-css/wiki/Basic-layout-5
 
-* **Basic-layout-6:**
+* **Basic-layout-6:** https://github.com/jtoufik/Grid-layout-in-css/wiki/Basic-layout-6
 
-* **Basic-layout-7:**
+* **Basic-layout-7:** https://github.com/jtoufik/Grid-layout-in-css/wiki/Basic-layout-7
 
-* **Basic-layout-8:**
+* **Basic-layout-8:** https://github.com/jtoufik/Grid-layout-in-css/wiki/Basic-layout-8
 
-* **Basic-layout-9:**
+* **Basic-layout-9:** https://github.com/jtoufik/Grid-layout-in-css/wiki/Basic-layout-9
 
 ## Advanced-layouts:
 
