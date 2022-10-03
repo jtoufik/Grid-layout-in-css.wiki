@@ -2,7 +2,7 @@
 
 * **Basic-layout-1:** https://github.com/jtoufik/Grid-layout-in-css/wiki/Basic-layout-1
 
-* **Basic-layout-2:**
+* **Basic-layout-2:** https://github.com/jtoufik/Grid-layout-in-css/wiki/Basic-layout-2
 
 * **Basic-layout-3:**
 
