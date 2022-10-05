@@ -6,6 +6,7 @@ Heb onderzocht welke layout ik ga maken en hoe ik dat ga doen.
 ## Ontwerpen
 Heb een snelle schets gemaakt hoe ik de layout ga implementeren.
 
+Zoals te zien heb ik 4 kolommen en 4 rijen geïmplementeerd, maar eigenlijk waren 2 kolommen / 3 rijen ook voldoende kwam ik later achter.
 
 ![image](https://user-images.githubusercontent.com/112856590/193558803-24cb086f-7c75-47dd-a50c-0709d0ea8c1a.png)
 
