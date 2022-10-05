@@ -5,6 +5,9 @@ Heb onderzocht welke layout ik ga maken en hoe ik dat ga doen.
 
 ## Ontwerpen
 
+Ik heb 3 kolommen gebruikt met daarbij 3 rijen.
+
+![image](https://user-images.githubusercontent.com/112856590/194032487-fc6f4b4d-13c7-4333-a5e9-f2c0492093d8.png)
 
 
 ## Bouwen
